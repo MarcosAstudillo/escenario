@@ -1,0 +1,2 @@
+# escenario
+Simulacion Entorno colaborativo
